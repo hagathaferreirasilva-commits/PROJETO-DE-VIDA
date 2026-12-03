@@ -1,0 +1,168 @@
+:root {
+  --red: #ea00ff;
+  --red2: #ff00ff;
+  --bg: #f5f5f1;
+  --dark: hsl(0, 5%, 13%);
+  --text: #ff0095;
+  --muted: #ae00ff;
+}
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(180deg, #ffffff, #eaeaea);
+  color: var(--text);
+}
+
+/* APP */
+.app {
+  max-width: 1000px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+/* TITLE */
+h1 {
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+/* TABS */
+.tabs {
+  position: relative;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.tab {
+  background: none;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  color: var(--muted);
+  padding: 8px 0;
+}
+
+.tab.active {
+  color: var(--dark);
+}
+
+/* INDICATOR ANIMADO */
+.indicator {
+  position: absolute;
+  bottom: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--red), var(--red2));
+  border-radius: 2px;
+  transition: all 0.4s cubic-bezier(.25,.8,.25,1);
+}
+
+/* VIEWER */
+.viewer {
+  position: relative;
+  height: 400px;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #000;
+}
+
+/* BACKGROUND */
+.bg {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to top, rgba(255,255,255,0.8), transparent),
+    var(--img) center/cover;
+
+  opacity: 0;
+  transition: 1s;
+  filter: blur(10px);
+}
+
+.bg.active {
+  opacity: 1;
+  filter: blur(0);
+}
+
+/* OVERLAY */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(255,255,255,0.6);
+}
+
+/* CONTENT */
+.content {
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: 0.5s;
+}
+
+.content.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* TEXT */
+.content h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+/* TIMER */
+.timer {
+  display: flex;
+  gap: 20px;
+}
+
+.timer div {
+  text-align: center;
+}
+
+.timer b {
+  font-size: 32px;
+  color: var(--red);
+}
+
+.timer span {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+
+  h1 {
+    font-size: 24px;
+  }
+
+  .viewer {
+    height: 300px;
+  }
+
+  .content {
+    left: 20px;
+    bottom: 20px;
+  }
+
+  .timer {
+    gap: 10px;
+  }
+
+  .timer b {
+    font-size: 24px;
+  }
+
+}

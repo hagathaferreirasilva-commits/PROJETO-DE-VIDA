@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Objetivos 2026</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<main class="app">
+
+  <h1>Meus Objetivos</h1>
+
+  <!-- TABS -->
+  <div class="tabs">
+    <button class="tab active"> Me formar em psicologia</button>
+    <button class="tab">Ter minha clínica</button>
+    <button class="tab">Ter minha casa própria</button>
+    <button class="tab">Formatura</button>
+
+    <div class="indicator"></div>
+  </div>
+
+  <!-- VIEWER -->
+  <section class="viewer">
+
+    <div class="bg active" style="--img:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvu17aaOYHN4Iv4vQ8ikziHvuaGwGbrPBZoLrNgPTj4xhO3AE-AvYudBQA&s=10')"></div>
+    <div class="bg" style="--img:url('https://uniube.br/images/noticias/22411.jpg')"></div>
+    <div class="bg" style="--img:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGCNRDe8lPQKjPlIOhG1KMFzJVMnECwJueBUwE4XoC6g&s=10')"></div>
+    <div class="bg" style="--img:url('https://i.pinimg.com/1200x/d3/2b/51/d32b512ec279907bdb91032697ec735c.jpg')"></div>
+
+    <div class="overlay"></div>
+
+    <div class="content active">
+      <h2> Me formar em psicologia</h2>
+      <div class="timer" data-i="0"></div>
+    </div>
+
+    <div class="content">
+      <h2>Ter minha clínica</h2>
+      <div class="timer" data-i="1"></div>
+    </div>
+
+    <div class="content">
+      <h2>Ter minha casa própria</h2>
+      <div class="timer" data-i="2"></div>
+    </div>
+
+    <div class="content">
+      <h2>Se formar na escola</h2>
+      <div class="timer" data-i="3"></div>
+    </div>
+
+  </section>
+
+</main>
+
+<script src="main.js"></script>
+</body>
+</html>
